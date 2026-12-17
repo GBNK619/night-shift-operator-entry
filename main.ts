@@ -330,7 +330,7 @@ function draw(): void {
 
   // Top lettering, straight line above the robot.
   const topText = "AUTONOMOUS OPERATOR";
-  drawText(topText, CX, 168, 4, 6, CREAM);
+  drawText(topText, CX, 174, 4, 2, CREAM);
 
   // Ribbon banner across the lower patch with the main lettering.
   polygon([[238, 796], [786, 796], [786, 876], [238, 876]], BURNT);
